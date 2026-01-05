@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Social Chat UI</title>
+
+<style>
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #9777ee;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+
+  .chat-container {
+    width: 360px;
+    height: 540px;
+    background: #ffffff;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    overflow: hidden;
+  }
+
+  /* ===== HEADER ===== */
+  .chat-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 15px;
+    background: #4a6cf7;
+    color: white;
+  }
+
+  .chat-header img {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    border: 2px solid white;
+  }
+
+  .header-text {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .header-text .name {
+    font-weight: bold;
+    font-size: 16px;
+  }
+
+  .header-text .status {
+    font-size: 12px;
+    opacity: 0.9;
+  }
+
+  /* ===== MESSAGES ===== */
+  .chat-messages {
+    flex: 1;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    overflow-y: auto;
+    background: #f7f8fa;
+  }
+
+  .message {
+    padding: 10px 14px;
+    border-radius: 18px;
+    max-width: 75%;
+    font-size: 14px;
+    line-height: 1.4;
+  }
+
+  .received {
+    background: #e4e6eb;
+    align-self: flex-start;
+  }
+
+  .sent {
+    background: #4addf7;
+    color: white;
+    align-self: flex-end;
+  }
+
+  /* ===== INPUT ===== */
+  .chat-input {
+    display: flex;
+    gap: 8px;
+    padding: 12px;
+    border-top: 1px solid #ddd;
+    background: #fff;
+  }
+
+  .chat-input input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 20px;
+    border: 1px solid #ccc;
+    outline: none;
+  }
+
+  .chat-input button {
+    padding: 10px 16px;
+    border-radius: 20px;
+    border: none;
+    background: #4a6cf7;
+    color: white;
+    font-weight: bold;
+  }
+</style>
+</head>
+
+<body>
+
+<div class="chat-container">
+
+  <!-- Header -->
+  <div class="chat-header">
+    <img src="https://i.pravatar.cc/100" alt="User">
+    <div class="header-text">
+      <div class="name">someone</div>
+      <div class="status">🟢 Online</div>
+    </div>
+  <div class="header-right">
+    <button class="call-btn" title="Audio Call">    📞</button>
+  </div>
+</div>
+
+  <!-- Messages -->
+  <div class="chat-messages">
+    <div class="message received">Hey How your day going</div>
+    <div class="message sent">Pretty good Working on a chat UI.</div>
+    <div class="message received">Nice This design looks clean.</div>
+    <div class="message sent">Thanks Still learning </div>
+  </div>
+
+  <!-- Input -->
+  <div class="chat-input">
+    <input type="text" placeholder="Type a message..." disabled>
+    <button>Send</button>
+  </div>
+
+</div>
+
+</body>
+</html>
